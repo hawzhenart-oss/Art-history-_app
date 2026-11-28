@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18231f">
+<title>ئەکادیمیای هونەری | مێژووی هونەر</title>
+<style>
+:root{--bg:#f4f2ec;--paper:#fffefa;--ink:#202923;--muted:#68736c;--green:#29483d;--gold:#c49a52;--line:#e6e2d8;--soft:#eaf0eb;--red:#9d5145}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.8}
+header{background:linear-gradient(120deg,#17251f,#355344);color:#fff;padding:25px max(20px,calc((100% - 1180px)/2));}
+.brand{display:flex;align-items:center;gap:14px}.mark{width:48px;height:48px;border:1px solid #bda16d;border-radius:14px;display:grid;place-items:center;color:#e8c98b;font-size:25px}
+h1{font-size:clamp(21px,4vw,30px);margin:0}header p{margin:5px 0 0;color:#d5dfd8;font-size:14px}
+.shell{max-width:1180px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:245px 1fr;gap:18px}
+aside,.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px}
+aside{padding:13px;height:max-content;position:sticky;top:12px}.navbtn{width:100%;border:0;background:transparent;text-align:right;padding:12px;border-radius:10px;font:inherit;cursor:pointer;color:var(--ink);margin:2px 0}.navbtn.active,.navbtn:hover{background:var(--soft);color:var(--green);font-weight:bold}
+main{min-width:0}.panel{padding:22px;margin-bottom:16px}.eyebrow{color:var(--gold);font-weight:bold;font-size:13px}.heading{font-size:23px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{padding:16px;background:#f7f5ef;border-radius:13px}.stat b{font-size:25px;display:block;color:var(--green)}
+.progress{height:9px;background:#e7e4dc;border-radius:10px;overflow:hidden}.progress span{display:block;height:100%;background:#668b73;width:0}
+.month{border:1px solid var(--line);border-radius:13px;margin:12px 0;overflow:hidden}.monthhead{background:#f7f5ef;padding:10px 14px;font-weight:bold}.lesson{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line)}.lesson button,.action{border:0;background:var(--green);color:white;border-radius:9px;padding:8px 13px;font:inherit;cursor:pointer}.lesson button.done{background:#e5eee7;color:#315a43}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}.tile{border:1px solid var(--line);border-radius:12px;padding:14px}.tile h3{margin:0 0 5px;font-size:17px}.muted{color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.tab{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 12px;cursor:pointer;font:inherit}.tab.active{background:var(--green);color:white}
+.content h3{font-size:18px;color:var(--green);margin:16px 0 5px}.content p{margin:5px 0 12px}.content li{margin:4px 0}.quote{border-right:3px solid var(--gold);padding:9px 14px;background:#faf7ef;border-radius:8px}
+input,textarea,select{font:inherit;border:1px solid #d8d4ca;border-radius:9px;padding:9px;width:100%;background:white}textarea{min-height:90px}
+label{display:block;font-weight:bold;margin:10px 0 4px}.question{padding:12px 0;border-bottom:1px solid var(--line)}.question label{font-weight:normal}.result{font-weight:bold;margin-top:12px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+.hidden{display:none!important}
+@media(max-width:760px){.shell{grid-template-columns:1fr;margin-top:12px}aside{position:static;display:flex;overflow:auto;gap:5px;padding:8px}.navbtn{white-space:nowrap;width:auto;padding:8px 11px}.stats{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.panel{padding:16px}.lesson{align-items:flex-start}.lesson button{white-space:nowrap}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="mark">✦</div><div><h1>ئەکادیمیای هونەری</h1><p>بەرنامەی ساڵانەی مێژووی هونەر · لە ئیمپرسیۆنیزم تا هایپەرڕیالیزم</p></div></div></header>
+<div class="shell">
+<aside>
+<button class="navbtn active" data-page="home">▦ داشبۆرد</button>
+<button class="navbtn" data-page="curriculum">▤ بەرنامەی ساڵانە</button>
+<button class="navbtn" data-page="lesson">▣ وانەکان</button>
+<button class="navbtn" data-page="library">▧ گەلەری هونەر</button>
+<button class="navbtn" data-page="assessment">✓ هەڵسەنگاندن</button>
+<button class="navbtn" data-page="records">▥ تۆمار و نمرەکان</button>
+</aside>
+<main>
+<section id="home" class="page">
+<div class="panel"><div class="eyebrow">بەخێربێیت</div><h2 class="heading">فێربوونی مێژووی هونەر بە شێوەیەکی ڕێکخراو</h2><p class="sub">بەرنامەکە ١٢ مانگ، ٣٦ وانە و ٥٤ کاتژمێرە. هەر وانەیەک ٩٠ خولەکە.</p>
+<div class="stats"><div class="stat"><b>٣٦</b><span>وانەی ساڵانە</span></div><div class="stat"><b>١٢</b><span>مانگی خوێندن</span></div><div class="stat"><b>٥٤</b><span>کاتژمێری وانە</span></div></div></div>
+<div class="panel"><h2 class="heading">پێشکەوتنی خوێندن</h2><p id="progressText" class="muted">٠ لە ٣٦ وانە تەواو کراوە</p><div class="progress"><span id="progressBar"></span></div></div>
+<div class="grid2"><div class="panel"><h3>📚 دەستپێکردن</h3><p class="muted">بڕۆ بۆ بەرنامەی ساڵانە و وانەی دڵخوازت هەڵبژێرە.</p><button class="action" onclick="showPage('curriculum')">بینینی بەرنامە</button></div><div class="panel"><h3>📝 تاقیکردنەوە</h3><p class="muted">پرسیارەکان و نمرەی خۆت تاقی بکەرەوە.</p><button class="action" onclick="showPage('assessment')">چوونە ناو تاقیکردنەوە</button></div></div>
+</section>
+<section id="curriculum" class="page hidden"><div class="panel"><div class="eyebrow">پلانی ١٢ مانگ</div><h2 class="heading">بەرنامەی ساڵانەی مێژووی هونەر</h2><p class="sub">٣ وانە لە هەر مانگێکدا · ٩٠ خولەک بۆ هەر وانەیەک</p><div id="curriculumList"></div></div></section>
+<section id="lesson" class="page hidden"><div class="panel"><div class="eyebrow" id="lessonNo">وانەی ١</div><h2 class="heading" id="lessonTitle">سەرهەڵدان و فەلسەفەی ئیمپرسیۆنیزم</h2><p class="sub">ماوە: ٩٠ خولەک · ئاست: ئەکادیمی</p><div class="tabs" id="lessonTabs"></div><div id="lessonBody" class="content"></div><div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:18px"><button class="action" id="completeBtn" onclick="completeCurrent()">وانەکە تەواو کرا</button><button class="tab" onclick="showPage('curriculum')">گەڕانەوە بۆ بەرنامە</button></div></div></section>
+<section id="library" class="page hidden"><div class="panel"><div class="eyebrow">کتێبخانەی بینراو</div><h2 class="heading">گەلەری هونەرمەندان و شێوازەکان</h2><p class="sub">ئەم بەشە شوێنی زیادکردنی وێنەی تابلۆ، زانیاری هونەرمەند و شیکارییە. لەم وەشانی سەرەتاییەدا ناوی هونەرمەندان و پێناسەی کورت دانراوە.</p><div class="grid2" id="artists"></div></div></section>
+<section id="assessment" class="page hidden"><div class="panel"><div class="eyebrow">هەڵسەنگاندنی فێربوون</div><h2 class="heading">تاقیکردنەوەی ئیمپرسیۆنیزم</h2><p class="sub">وەڵامی ڕاست هەڵبژێرە، پاشان نمرەکەت ببینە.</p><form id="quiz">
+<div class="question"><b>١. ئیمپرسیۆنیزم لە کوێ سەری هەڵدا؟</b><label><input type="radio" name="q1" value="a"> ئیتاڵیا</label><label><input type="radio" name="q1" value="b"> فەڕەنسا</label><label><input type="radio" name="q1" value="c"> ئەڵمانیا</label></div>
+<div class="question"><b>٢. گرنگترین بابەتی سەرنجی ئیمپرسیۆنیستەکان چی بوو؟</b><label><input type="radio" name="q2" value="a"> کاریگەری ڕووناکی و ساتی بینین</label><label><input type="radio" name="q2" value="b"> تەنها چیرۆکی ئایینی</label><label><input type="radio" name="q2" value="c"> شێوەی ئەندازیاری</label></div>
+<div class="question"><b>٣. کام هونەرمەند بە تابلۆی Impression, Sunrise ناسراوە؟</b><label><input type="radio" name="q3" value="a"> پابڵۆ پیکاسۆ</label><label><input type="radio" name="q3" value="b"> کڵۆد مۆنێ</label><label><input type="radio" name="q3" value="c"> ڤان گۆگ</label></div>
+<button class="action" type="submit">هەژمارکردنی نمرە</button></form><div id="quizResult" class="result"></div></div></section>
+<section id="records" class="page hidden"><div class="panel"><div class="eyebrow">بەڕێوەبردنی پۆل</div><h2 class="heading">تۆماری قوتابی و نمرە</h2><p class="sub">تۆمارەکان لەسەر ئەم ئامێرە هەڵدەگیرێن.</p><label>ناوی قوتابی</label><input id="studentName" placeholder="ناوی قوتابی بنووسە"><label>نمرە / ١٠٠</label><input id="studentGrade" type="number" min="0" max="100" placeholder="وەک ٨٥"><label>تێبینی مامۆستا</label><textarea id="studentNote" placeholder="تێبینییەک بنووسە..."></textarea><button class="action" onclick="saveRecord()">تۆمارکردن</button><div id="recordList" style="margin-top:18px"></div></div></section>
+</main></div><footer>وەشانی سەرەتایی · ئەکادیمیای هونەری · هەموو مافەکان پارێزراون</footer>
+<script>
+const months=[
+["ئیمپرسیۆنیزم",["سەرهەڵدان و فەلسەفەی ئیمپرسیۆنیزم","تایبەتمەندی و تەکنیکەکانی ئیمپرسیۆنیزم","هونەرمەندان و شیکاری تابلۆکانی ئیمپرسیۆنیزم"]],
+["پۆست ئیمپرسیۆنیزم",["سەرهەڵدان و جیاوازییەکان","ڤان گۆگ و سێزان","گۆگین و گۆڕینی شێوە و ڕەنگ"]],
+["سیمبۆلیزم و ئارت نوڤۆ",["فەلسەفەی سیمبۆلیزم","ڕەمز و واتا لە تابلۆدا","ئارت نوڤۆ و شێوەی سروشتی"]],
+["فاڤیزم و ئێکسپرسیۆنیزم",["ڕەنگی ئازاد لە فاڤیزمدا","سەرهەڵدانی ئێکسپرسیۆنیزم","شیکاری تابلۆکانی ماتیس و مونک"]],
+["کیوبیزم و فیوتۆریزم",["کیوبیزم و شێوەی فرەڕوو","پیکاسۆ و بڕاک","جوڵە و خێرایی لە فیوتۆریزمدا"]],
+["دادائیزم و سوریالیزم",["بیرۆکەی دژەهونەری دادا","ناخودئاگایی و خەون لە سوریالیزمدا","شیکاری کارەکانی دالی و ماگریت"]],
+["ئابستراکت ئێکسپرسیۆنیزم",["سەرهەڵدان و فەلسەفە","جێ فڵچە و جوڵەی جەستە","پۆڵۆک و ڕۆثکۆ"]],
+["پۆپ ئارت و ئۆپ ئارت",["کەلتووری بەکارهێنان و پۆپ ئارت","ئەنڈی وارهۆڵ","بینین و هەڵەی ئۆپتیکی لە ئۆپ ئارتدا"]],
+["مینیمالیزم و کۆنسێپچوواڵ ئارت",["کەمکردنەوەی شێوە لە مینیمالیزمدا","بیرۆکە وەک ناوەندی هونەر","شیکاری نموونە هونەرییەکان"]],
+["فۆتۆڕیالیزم",["سەرهەڵدان و پەیوەندی بە فۆتۆگرافی","وردەکاری و ڕووناکی","شیکاری تابلۆی فۆتۆڕیالیستی"]],
+["هایپەرڕیالیزم",["سەرهەڵدان و تایبەتمەندییەکان","وردەکاری، ماددە و ڕووناکی","شیکاری تابلۆ و پڕۆژەی کرداری"]],
+["کۆتایی و پڕۆژە",["بەراوردی جوڵە هونەرییەکان","ئامادەکردنی پڕۆژەی کۆتایی","پێشکەشکردن و هەڵسەنگاندنی کۆتایی"]]
+];
+let current=1, currentSection=0;
+const sections=["پێناسە و پێشەکی","بارودۆخی مێژوویی","فەلسەفە و بیرکردنەوە","تایبەتمەندی فۆرمی و تەکنیکی","هونەرمەندان","شیکاری تابلۆ","ئەرکی کرداری"];
+const lessonData={
+1:[
+`ئیمپرسیۆنیزم جوڵەیەکی گرنگی هونەرییە کە لە کۆتایی سەدەی نۆزدەهەم لە فەڕەنسا سەری هەڵدا. ئامانجی سەرەکی تۆمارکردنی کاریگەرییە خێرا و گۆڕاوەکانی ڕووناکی، ڕەنگ و ساتی بینین بوو. وشەی Impression واتای «تێڕوانین» یان «کاریگەریی ساتێک» دەگەیەنێت.`,
+`لە نیوەی دووەمی سەدەی نۆزدەهەمدا پاریس گۆڕانکارییەکی گەورەی کۆمەڵایەتی و پیشەسازی بەخۆوە بینی. کامێرای فۆتۆگرافی، ژیانی شار و گۆڕانی پەیوەندی هونەرمەند بە سروشت، ڕێگای نوێیان بۆ تابلۆکردن خۆش کرد. هونەرمەندان دەرەوەی ئەکادیمیا و پێوەرە کۆنەکان کاریان دەکرد.`,
+`ئیمپرسیۆنیستەکان باوەڕیان وابوو کە تابلۆ نابێت تەنها شێوەیەکی جێگیر پیشان بدات؛ بەڵکو دەبێت ئەوە تۆمار بکات کە چاوی هونەرمەند لە ساتێکی دیاریکراودا دەیبینێت. ڕووناکی و هەوا و کات کاریگەرییان لەسەر ڕەنگ و شێوە هەیە.`,
+`جێ فڵچەی کورت و ئازاد، ڕەنگی پاک لە تەنیشت یەکتر، کەمکردنەوەی تێکەڵکردنی ڕەنگ لەسەر پالێت، گرنگیدان بە ڕووناکی سروشتی و کاری دەرەوە (Plein air) لە تایبەتمەندییە سەرەکییەکانن. هەروەها سێبەرەکان زۆرجار ڕەنگی تۆخ و ڕەشی تەواو نین.`,
+`کڵۆد مۆنێ: گرنگی بە گۆڕانی ڕووناکی و کات دەدا. پیێر-ئۆگۆست ڕێنووار: مرۆڤ و کۆمەڵایەتی بە ڕەنگی گەرم دەخستەڕوو. ئێدگار دەگا: جوڵە و ساتی ژیانی ڕۆژانەی دەگرتەوە.`,
+`لە تابلۆی Impression, Sunrise ـی مۆنێ (١٨٧٢)دا، هەڵاتنی خۆر لەسەر ئاو بە چەند جێ فڵچەیەکی ئازاد و ڕەنگی گەرم نیشان دراوە. شێوەکان بە وردی واقیعی نەکێشراون؛ بەڵکو کاریگەریی گشتیی ڕووناکی و هەوا دەگوازرێتەوە. لە شیکارییەکەتدا سەرنج بدە بە پێکهاتە، ڕەنگ، ڕووناکی و ئاراستەی جێ فڵچەکان.`,
+`تابلۆیەک لە دیمەنێکی دەرەوە هەڵبژێرە. لە ماوەی ٢٠ خولەکدا بە جێ فڵچەی کورت و ئازاد تەنها کاریگەریی ڕووناکی و ڕەنگ تۆمار بکە؛ وردەکارییە بچووکەکان مەکێشە. پاشان لە ٥ ڕستەدا باسی ئەوە بکە کە ڕووناکی چۆن گۆڕانی ڕەنگی شتەکان دروست دەکات.`
+],
+2:[
+`تەکنیکەکانی ئیمپرسیۆنیزم بۆ گەیاندنی کاریگەریی ساتێکی بینین دروست کران. هونەرمەند هەوڵ دەدات ڕووناکی، هەوا و جوڵە بە جێ فڵچەی دیار و ڕەنگی زیندوو پیشان بدات، نەک بە وردەکارییەکی زۆر و سنووری ڕەق.`,
+`پەرەسەندنی شارنشینی، گەشتکردن بە شەمەندەفەر و دەرکەوتنی بۆیەی تیوبی هێنا کە هونەرمەندان ئاسانتر بتوانن لە دەرەوە کار بکەن. ئەمە کاری دەرەوە (Plein air)ی بەهێز کرد.`,
+`لە بیرکردنەوەی ئیمپرسیۆنیستییدا ڕەنگ شتێکی جێگیر نییە؛ بە پێی کات، هەوا و تیشکی خۆر دەگۆڕێت. بۆیە تابلۆکە هەوڵی گرتنی ساتێک دەدات، نەک وێنەیەکی هەمیشەیی.`,
+`١) جێ فڵچەی کورت و دیار. ٢) دانانی ڕەنگە پاکەکان لە تەنیشت یەکتر. ٣) بەکارهێنانی ڕەنگی تەواوکەر بۆ زیادکردنی زیندوویی. ٤) سێبەری ڕەنگدار. ٥) کەمکردنەوەی هێڵی سنووردار. ٦) کاری دەرەوە و خێرایی لە تۆمارکردنی ساتدا.`,
+`مۆنێ لە زنجیرەی کڵێسا و کۆپە عەلفەکاندا گۆڕانی ڕووناکی تۆمار کرد. ڕێنووار لە ڕەنگی پێست و خۆشی کۆمەڵایەتی سوود وەردەگرت. کامی پێسارۆ دیمەنی سروشت و ژیانی گوندی بە جێ فڵچەی بەردەوام دەگرتەوە.`,
+`لە شیکاری تابلۆیەکی مۆنێدا، سەرەتا سەرچاوەی ڕووناکی بدۆزەرەوە؛ پاشان ڕەنگە گەرم و ساردەکان جیا بکەرەوە. سەیری ئەوە بکە جێ فڵچەکان بە چ ئاراستەیەک دانراون و چۆن هەستی جوڵە و هەوا دروست دەکەن. لە کۆتاییدا بپرسە: ئەگەر ڕووناکی بگۆڕێت، تابلۆکە چۆن دەگۆڕێت؟`,
+`دوو وێنەی هەمان شت لە دوو کاتی جیاوازدا بکێشە؛ یەکێک بە ڕووناکی بەیانی و یەکێک بە ڕووناکی ئێوارە. بە هەمان پێکهاتە کار بکە، بەڵام ڕەنگ و جێ فڵچەکان بگۆڕە. لە کۆتاییدا جیاوازیی هەست و ڕووناکییان بەراورد بکە.`
+]};
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='records')renderRecords()}
+document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+function allLessons(){return months.flatMap((m,mi)=>m[1].map((name,li)=>({num:mi*3+li+1,month:mi+1,title:name,period:m[0]})))}
+function renderCurriculum(){let html='';months.forEach((m,mi)=>{html+=`<div class="month"><div class="monthhead">مانگی ${mi+1} · ${m[0]}</div>`;m[1].forEach((name,li)=>{let n=mi*3+li+1,done=getDone().includes(n);html+=`<div class="lesson"><div><b>وانەی ${n}:</b> ${name}<div class="muted">٩٠ خولەک</div></div><button class="${done?'done':''}" onclick="openLesson(${n})">${done?'تەواوە':'کردنەوە'}</button></div>`});html+='</div>'});document.getElementById('curriculumList').innerHTML=html}
+function getDone(){return JSON.parse(localStorage.getItem('artDone')||'[]')}
+function openLesson(n){current=n;currentSection=0;renderLesson();showPage('lesson')}
+function renderLesson(){let l=allLessons()[current-1];document.getElementById('lessonNo').textContent='وانەی '+current+' · مانگی '+l.month+' · '+l.period;document.getElementById('lessonTitle').textContent=l.title;document.getElementById('lessonTabs').innerHTML=sections.map((s,i)=>`<button class="tab ${i===currentSection?'active':''}" onclick="selectSection(${i})">${s}</button>`).join('');let data=lessonData[current];let body=data?data[currentSection]:`ئەم بەشە بۆ وانەی «${l.title}» ئامادە دەکرێت. لە وەشانی تەواوی پڕۆژەدا پێناسە، بارودۆخی مێژوویی، فەلسەفە، تەکنیک، هونەرمەندان، شیکاری تابلۆ و ئەرکی کرداری بە وردی زیاد دەکرێن.`;document.getElementById('lessonBody').innerHTML=`<h3>${sections[currentSection]}</h3><p>${body}</p>`;document.getElementById('completeBtn').textContent=getDone().includes(current)?'وانەکە تەواو کراوە':'وانەکە تەواو کرا'}
+function selectSection(i){currentSection=i;renderLesson()}
+function completeCurrent(){let a=getDone();if(!a.includes(current))a.push(current);localStorage.setItem('artDone',JSON.stringify(a));renderLesson();renderCurriculum();renderProgress()}
+function renderProgress(){let n=getDone().length;document.getElementById('progressText').textContent=`${n} لە ٣٦ وانە تەواو کراوە`;document.getElementById('progressBar').style.width=(n/36*100)+'%'}
+document.getElementById('quiz').onsubmit=e=>{e.preventDefault();let ans={q1:'b',q2:'a',q3:'b'},score=0;Object.keys(ans).forEach(k=>{if(document.querySelector(`input[name="${k}"]:checked`)?.value===ans[k])score++});document.getElementById('quizResult').textContent=`نمرەکەت: ${score*100/3|0}/١٠٠ · ${score} لە ٣ وەڵامی ڕاست`;localStorage.setItem('artLastQuiz',String(score*100/3|0))};
+function saveRecord(){let name=document.getElementById('studentName').value.trim(),grade=Number(document.getElementById('studentGrade').value),note=document.getElementById('studentNote').value.trim();if(!name||!Number.isFinite(grade)||grade<0||grade>100){alert('تکایە ناو و نمرەی دروست بنووسە.');return}let a=JSON.parse(localStorage.getItem('artRecords')||'[]');a.push({name,grade,note,date:new Date().toLocaleDateString('ckb-IQ')});localStorage.setItem('artRecords',JSON.stringify(a));document.getElementById('studentName').value='';document.getElementById('studentGrade').value='';document.getElementById('studentNote').value='';renderRecords()}
+function renderRecords(){let a=JSON.parse(localStorage.getItem('artRecords')||'[]');document.getElementById('recordList').innerHTML=a.length?'<h3>تۆمارەکان</h3>'+a.map(r=>`<div class="tile" style="margin:8px 0"><b>${esc(r.name)}</b> · ${r.grade}/١٠٠ <span class="muted">${esc(r.date)}</span><div class="muted">${esc(r.note)}</div></div>`).join(''):'<p class="muted">هێشتا هیچ تۆمارێک نییە.</p>'}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const artistData=[['کڵۆد مۆنێ','ئیمپرسیۆنیزم','ڕووناکی و گۆڕانی سات لە دیمەنی سروشتدا'],['پیێر-ئۆگۆست ڕێنووار','ئیمپرسیۆنیزم','مرۆڤ، ڕەنگی گەرم و ژیانی کۆمەڵایەتی'],['ڤینسێنت ڤان گۆگ','پۆست ئیمپرسیۆنیزم','جێ فڵچەی ئاشکرا و ڕەنگی دەربڕینگەری'],['پۆڵ سێزان','پۆست ئیمپرسیۆنیزم','بنیاتنانی شێوە بە ڕووی ئەندازیاری'],['هێنری ماتیس','فاڤیزم','ڕەنگی ئازاد و پێکهاتەی ڕوون'],['پابڵۆ پیکاسۆ','کیوبیزم','شکاندن و فرەڕوویی شێوە']];
+document.getElementById('artists').innerHTML=artistData.map(a=>`<div class="tile"><h3>${a[0]}</h3><div class="eyebrow">${a[1]}</div><p class="muted">${a[2]}</p></div>`).join('');
+renderCurriculum();renderProgress();renderLesson();
+</script>
+</body></html>
